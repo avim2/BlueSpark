@@ -1,23 +1,30 @@
 {
-  "release": 30,
-  "commit": "32daeef",
-  "date": "2026-11-30",
-  "zip": "builds/ttt2-playtest-release30-32daeef.zip",
-  "sha256": "d48c05111c7612ea5e0741c0ce87ac520ffa4dfe9c46472903f910764f1d5dc8",
-  "size": 68987457,
+  "release": 31,
+  "commit": "3ed95df",
+  "date": "2026-12-03",
+  "zip": "builds/ttt2-playtest-release31-3ed95df.zip",
+  "sha256": "7ecaeff0450e7d23cceeacccde151a70678569909423ac36f923c4985e82db16",
+  "size": 69001493,
   "notes": [
-    "Fixed: after a match was called off before it began, the next match you found could fail to start",
-    "Fixed: a fight could freeze when the opponent's connection went silent; it now ends after 20 seconds without them",
-    "Finding a match is more reliable when the relay is slow to answer",
-    "Fixed: Enter and Esc could act twice on BlueSpark's pages",
-    "Fixed: after a search ends, the focus is back on FIND MATCH",
-    "With no controller plugged in, the START prompts are hidden",
-    "Reduced the stutter at each player's first tag",
-    "The Benchmark now runs with your \"potato CPU helper\" setting and names it in the result (\"CPU helper on\" / \"CPU helpe..."
+    "In Settings > Profile, the Icon row opens a picker, and an icon you earned can be chosen there",
+    "With \"Open on\" set to the game's menu, the game reaches its main menu sooner at start",
+    "The first-start options page also asks whether you want the combo counter in online fights",
+    "Settings > Sound has a new switch that turns off BlueSpark's menu music",
+    "Searching for a Ranked match with a team that can't be used online now shows a message asking you to pick another team",
+    "Fixed: a match could be called off at the start when the joining player's team information was missed by the host",
+    "In a lobby fight, a \"match settings\" prompt shows the input delay that suits your connection: change it with left and...",
+    "In the lobby the larger of the two players' delay numbers is played, and later games of a set keep it without asking...",
+    "A delay number you changed in that prompt is remembered for your next fights",
+    "Fighting online ignores a network reset that does not come from your opponent's console",
+    "Fighting online ignores a malformed game announcement",
+    "Fixed: with the default renderer the two players' games could start a round out of step, so one player got deeper rol...",
+    "In Practice, the input history's rows are easier to tell apart: every second row has a lighter band, and the rows are...",
+    "In Throw Break Training, the dummy now waits for you to get up before its next throw",
+    "In Practice and Throw Break Training, the mid-screen notices sit higher, clear of the fighters' hands",
+    "In the Practice command history the round coloured attack buttons of 5.3.1 are replaced by the game's own pictures, w...",
+    "The launcher checks your player name before Play; a refused name gets a notice and must be changed",
+    "Fixed: a costume saved for one character could be put on another, leaving a fighter drawn without limbs",
+    "If the game freezes, it now saves a small crash file before it closes"
   ],
-  "name": "Release 5.3.1",
-  "profile": {
-    "file": "ttt2-pgo-release30-32daeef.profdata",
-    "size": 33655040
-  }
+  "name": "Release 5.4"
 }
