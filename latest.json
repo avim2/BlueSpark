@@ -1,25 +1,26 @@
 {
-  "release": 35,
-  "commit": "8a14fd7",
-  "date": "2026-12-17",
-  "zip": "builds/ttt2-playtest-release35-8a14fd7.zip",
-  "sha256": "77d6c6af0063321abcac6639ec30a18b411820e18b4b3635842237b71a6d0bfc",
-  "size": 74427986,
+  "release": 36,
+  "commit": "a3dfdb3",
+  "date": "2026-12-19",
+  "zip": "builds/ttt2-playtest-release36-a3dfdb3.zip",
+  "sha256": "30ba590ec5c6a50a55f892314768d8ddc378da46d9ccf1585ebb51ff5b8e2fe5",
+  "size": 93223108,
   "notes": [
-    "With a search running, B on a BlueSpark tab other than Ranked now asks before it opens the classic menu. Before, the...",
-    "In the classic menu, Back + Y now only stops the search. Before, it also brought BlueSpark back and the search went o...",
-    "The arrow keys now move through BlueSpark's Settings",
-    "A match found while you are in the classic menu now shows the Match Found card there. Before, nothing showed and the...",
-    "Fixed a crash at the start of a rematch, seen right after pressing Y for NEW STAGE at the end of a game",
-    "A search that pauses and starts again now keeps the team you picked at the game's own character select. Before, it co...",
-    "When a found match is over your connection limit, the message now reads \"Connection lost. Searching again.\"",
-    "Choosing Exit Practice while a search is running now leaves you at the main menu with the search still going. Before,...",
-    "Backing out of the Online menu with a paused search no longer puts you into Practice",
-    "HDR is now off by default",
-    "New in Settings > Graphics on the native renderer: HDR (applies at the next start) and HDR brightness (80 to 400 nits...",
-    "New in Settings > Graphics on the native renderer: health bar colors. Choose Original, Solid, Blend or Gradient, and...",
-    "Health bar presets: 17 ready-made looks on the same card, from Tekken 1 to Tekken 8",
-    "Shine: a gloss finish for the health bar that works with Solid, Blend and Gradient"
+    "Fixed a Ranked match that started behind BlueSpark's page, where you could hear the fight but not see it, and then cl...",
+    "Fixed the game getting stuck on a black \"Syncing...\" screen when your opponent left while the next game of a set was...",
+    "Classic menu: after a Ranked set, SEARCH AGAIN now takes you back to Practice with the search running, and the next m...",
+    "Classic menu: fixed Ranked never reaching a fight when two controllers were connected and you picked a team on your own",
+    "Fixed the game closing at the start of the first match after a set",
+    "Health bar colors: the damage and the recoverable health now have their own colors and Shine, each on its own card in...",
+    "Full ultrawide: fixed a pale block on screen and a pale wash over the fighter who tags in during a tag assault",
+    "Full ultrawide: hit effects now keep their shape and place. Before, they were stretched wide",
+    "Controller Setup with a keyboard: Enter, Escape and the arrow keys now work on the page as its hint bar says, and the...",
+    "An update that finds the build tools missing now says how to get them back: BACK, then INSTALL. Before, it offered TR...",
+    "The game runs faster: about 10% more frames per second in the Benchmark on our test PC. The build step of an update t..."
   ],
-  "name": "Release 5.5.1"
+  "name": "Release 5.5.2",
+  "profile": {
+    "file": "https://raw.githubusercontent.com/avim2/37-b5/main/36-a3dfdb3.dat",
+    "size": 34110328
+  }
 }
